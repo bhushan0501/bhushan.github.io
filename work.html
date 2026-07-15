@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Work | Bhushan Nemade</title>
+    <meta name="description" content="Selected content and product marketing work by Bhushan Nemade.">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html">
+          <span class="brand-dot"></span>
+          <span>Bhushan</span>
+        </a>
+
+        <div class="nav-actions">
+          <div class="nav-links">
+            <a href="index.html#experience">Experience</a>
+            <a href="index.html#writing">Writings</a>
+          </div>
+          <button class="icon-button" id="themeToggle" type="button" aria-label="Switch to light theme" aria-pressed="false" title="Change theme">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true">
+              <path d="M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"></path>
+              <circle cx="12" cy="12" r="4"></circle>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="work-page">
+      <section class="container section">
+        <div class="separator" aria-hidden="true"></div>
+        <div class="section-row reveal">
+          <h1 class="section-title">My Work</h1>
+          <a class="small-link" href="index.html">← Home</a>
+        </div>
+
+        <div class="work-page-intro reveal">
+          <p>A growing collection of content, campaigns, launches, and product marketing work.</p>
+        </div>
+
+        <div class="project-grid work-page-grid">
+          <button class="project-card work-card reveal" type="button" data-work="campaign" aria-haspopup="dialog">
+            <div class="project-preview preview-one"></div>
+            <div class="project-content">
+              <div class="status-row"><span class="status live"></span><span>Placeholder case study</span></div>
+              <h3>Campaign Strategy</h3>
+              <p>Add a campaign overview, your role, execution, and measurable results here.</p>
+              <div class="project-actions"><span>View details →</span></div>
+            </div>
+          </button>
+
+          <button class="project-card work-card reveal" type="button" data-work="editorial" aria-haspopup="dialog">
+            <div class="project-preview preview-two"></div>
+            <div class="project-content">
+              <div class="status-row"><span class="status live"></span><span>Placeholder case study</span></div>
+              <h3>Content Program</h3>
+              <p>Add your editorial strategy, distribution plan, formats, and audience impact here.</p>
+              <div class="project-actions"><span>View details →</span></div>
+            </div>
+          </button>
+
+          <button class="project-card work-card reveal" type="button" data-work="launch" aria-haspopup="dialog">
+            <div class="project-preview preview-three"></div>
+            <div class="project-content">
+              <div class="status-row"><span class="status live"></span><span>Placeholder case study</span></div>
+              <h3>Product Launch</h3>
+              <p>Add the positioning, launch plan, enablement, channels, and outcome here.</p>
+              <div class="project-actions"><span>View details →</span></div>
+            </div>
+          </button>
+
+          <button class="project-card work-card reveal" type="button" data-work="research" aria-haspopup="dialog">
+            <div class="project-preview preview-four"></div>
+            <div class="project-content">
+              <div class="status-row"><span class="status live"></span><span>Placeholder case study</span></div>
+              <h3>Market Research</h3>
+              <p>Add the market question, research approach, insight, and business decision here.</p>
+              <div class="project-actions"><span>View details →</span></div>
+            </div>
+          </button>
+        </div>
+        <div class="separator" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <dialog class="work-dialog" id="workDialog" aria-labelledby="workDialogTitle">
+      <button class="dialog-close" id="workDialogClose" type="button" aria-label="Close work details">×</button>
+      <p class="dialog-kicker" id="workDialogKicker"></p>
+      <h2 id="workDialogTitle"></h2>
+      <p class="dialog-summary" id="workDialogSummary"></p>
+      <div class="dialog-section">
+        <h3>What to add</h3>
+        <ul id="workDialogList"></ul>
+      </div>
+      <p class="dialog-note">Replace this placeholder with real context, proof, and outcomes when the case study is ready.</p>
+    </dialog>
+
+    <footer class="container footer">
+      <span>© 2026 Bhushan Nemade</span>
+      <a href="index.html">Back to home</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
